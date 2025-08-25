@@ -44,5 +44,10 @@ int main() {
     string case4 = "([])";
     string case5 = "([)]";
 
+    cout << "Case 1: ()     is " << boolalpha << sln.isValid(case1) << endl;
+    cout << "Case 2: ()[]{} is " << boolalpha << sln.isValid(case2) << endl;
+    cout << "Case 3: (]     is " << boolalpha << sln.isValid(case3) << endl;
+    cout << "Case 4: ([])   is " << boolalpha << sln.isValid(case4) << endl;
+    cout << "Case 5: ([)]   is " << boolalpha << sln.isValid(case5) << endl;
 
 }
